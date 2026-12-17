@@ -2,12 +2,20 @@
 
 **Physics-Aware Multi-Channel cAFM Drift Alignment, Uncertainty-Quantified GP Spectroscopy, Blind Mid-Gap Discovery, Official `DTMicroscope` Digital Twin Active Sweeps, and Valency MCP Literature Attribution.**
 
-## Documentation
+## Documentation & Interactive Deliverables
+- **1–2 Page Submission Summary:** [`docs/PROJECT_SUMMARY_1_2_PAGES.md`](docs/PROJECT_SUMMARY_1_2_PAGES.md)
+- **Interactive Browser Bias & Digital-Twin Explorer (5.2 MB, zero install):** [`outputs/SpectroTrack_Interactive_Explorer.html`](outputs/SpectroTrack_Interactive_Explorer.html)
+- **Self-Contained Visual Judge Report:** [`outputs/SpectroTrack_MCP_Report.html`](outputs/SpectroTrack_MCP_Report.html)
 - **Master Solution Blueprint & Engineering Cycles (0–8):** [`docs/SOLUTION_DESIGN_AND_CYCLE.md`](docs/SOLUTION_DESIGN_AND_CYCLE.md)
-- **Complete Engineering Cycle Log & Verified Results (Cycles 0–10):** [`docs/CYCLE_LOG.md`](docs/CYCLE_LOG.md)
+- **Complete Engineering Cycle Log & Verified Results (Cycles 0–14):** [`docs/CYCLE_LOG.md`](docs/CYCLE_LOG.md)
 - **Valency MCP Integration Protocol:** [`docs/VALENCY_MCP_PROTOCOL.md`](docs/VALENCY_MCP_PROTOCOL.md)
 
 ## Quickstart
+
+### 0. Install Dependencies (includes official `pycroscopy/DTMicroscope`)
+```bash
+pip install -r requirements.txt
+```
 
 ### 1. Run Full Verification Test Suite
 ```bash

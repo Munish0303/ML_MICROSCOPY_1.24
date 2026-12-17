@@ -3,9 +3,18 @@
 import sys
 from pathlib import Path
 import numpy as np
+import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
+_DT_ROOT = ROOT / "external" / "DTMicroscope"
+if _DT_ROOT.exists():
+    sys.path.insert(0, str(_DT_ROOT))
+
+pytest.importorskip(
+    "DTMicroscope",
+    reason="Install official DTMicroscope via: pip install git+https://github.com/pycroscopy/DTMicroscope.git",
+)
 
 from spectrotrack.active_sweep import run_autonomous_active_sweep
 from spectrotrack.dt_twin import CAFM_DigitalTwin, apply_dt_modification_to_array, detect_pid_lag_warning
